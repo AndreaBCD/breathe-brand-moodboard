@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breathe Create Design - Brand Moodboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding: 40px 20px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 300;
+            margin-bottom: 10px;
+            color: #2d3748;
+        }
+
+        .breathe { color: #7cb342; }
+        .create {
+            color: #ab47bc;
+            animation: pulse 3s ease-in-out infinite;
+        }
+        .design { color: #5c6bc0; }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.8; transform: scale(1.05); }
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #718096;
+            font-style: italic;
+        }
+
+        .section {
+            background: white;
+            margin-bottom: 40px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #2d3748;
+            border-bottom: 3px solid #7cb342;
+            padding-bottom: 10px;
+        }
+
+        .palettes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .palette {
+            border: 2px solid #e2e8f0;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .palette:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .palette-header {
+            padding: 20px;
+            background: #f7fafc;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #2d3748;
+        }
+
+        .color-strip {
+            display: flex;
+            height: 120px;
+        }
+
+        .color {
+            flex: 1;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding: 10px;
+            color: white;
+            font-size: 0.85rem;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+            font-weight: 500;
+        }
+
+        .logo-concepts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+        }
+
+        .logo-concept {
+            text-align: center;
+            padding: 40px;
+            background: #f7fafc;
+            border-radius: 15px;
+            border: 2px solid #e2e8f0;
+        }
+
+        .logo-horizontal {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 20px;
+        }
+
+        .logo-stacked {
+            font-size: 2rem;
+            font-weight: 300;
+            line-height: 1.4;
+        }
+
+        .logo-stacked div {
+            margin: 5px 0;
+        }
+
+        .brand-direction {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .direction-card {
+            padding: 25px;
+            background: linear-gradient(135deg, #f7fafc 0%, #e2e8f0 100%);
+            border-radius: 15px;
+            border-left: 4px solid #7cb342;
+        }
+
+        .direction-card h3 {
+            color: #2d3748;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .direction-card p {
+            color: #4a5568;
+            font-size: 0.95rem;
+        }
+
+        .typography-examples {
+            display: grid;
+            gap: 30px;
+        }
+
+        .type-sample {
+            padding: 30px;
+            background: #f7fafc;
+            border-radius: 15px;
+            border: 2px solid #e2e8f0;
+        }
+
+        .type-heading {
+            font-weight: 600;
+            color: #7cb342;
+            margin-bottom: 15px;
+        }
+
+        .font-display {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #2d3748;
+        }
+
+        .font-body {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #4a5568;
+        }
+
+        .applications-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .application-card {
+            padding: 30px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #7cb342 0%, #689f38 100%);
+            color: white;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .application-card:hover {
+            transform: scale(1.05);
+        }
+
+        .application-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .note {
+            background: #fff8e1;
+            border-left: 4px solid #ffa726;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .note strong {
+            color: #f57c00;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #718096;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>
+                <span class="breathe">breathe</span>
+                <span class="create">create</span>
+                <span class="design">design</span>
+            </h1>
+            <p class="subtitle">Brand Rebrand Moodboard - Fresh Botanical Sophistication</p>
+        </header>
+
+        <!-- Color Palettes -->
+        <section class="section">
+            <h2>Color Palette Options</h2>
+            <div class="palettes-grid">
+                <!-- Palette 1: Fresh Botanical -->
+                <div class="palette">
+                    <div class="palette-header">Option 1: Fresh Botanical</div>
+                    <div class="color-strip">
+                        <div class="color" style="background: #7cb342;">#7CB342</div>
+                        <div class="color" style="background: #9ccc65;">#9CCC65</div>
+                        <div class="color" style="background: #c5e1a5;">#C5E1A5</div>
+                        <div class="color" style="background: #ab47bc;">#AB47BC</div>
+                        <div class="color" style="background: #ba68c8;">#BA68C8</div>
+                    </div>
+                </div>
+
+                <!-- Palette 2: Eucalyptus -->
+                <div class="palette">
+                    <div class="palette-header">Option 2: Eucalyptus</div>
+                    <div class="color-strip">
+                        <div class="color" style="background: #689f38;">#689F38</div>
+                        <div class="color" style="background: #81c784;">#81C784</div>
+                        <div class="color" style="background: #a5d6a7;">#A5D6A7</div>
+                        <div class="color" style="background: #8e24aa;">#8E24AA</div>
+                        <div class="color" style="background: #9c27b0;">#9C27B0</div>
+                    </div>
+                </div>
+
+                <!-- Palette 3: Deeper Garden -->
+                <div class="palette">
+                    <div class="palette-header">Option 3: Deeper Garden</div>
+                    <div class="color-strip">
+                        <div class="color" style="background: #558b2f;">#558B2F</div>
+                        <div class="color" style="background: #66bb6a;">#66BB6A</div>
+                        <div class="color" style="background: #81c784;">#81C784</div>
+                        <div class="color" style="background: #7b1fa2;">#7B1FA2</div>
+                        <div class="color" style="background: #8e24aa;">#8E24AA</div>
+                    </div>
+                </div>
+            </div>
+            <div class="note">
+                <strong>Note:</strong> All palettes feature fresh green tones paired with complementary plum/mauve accents for sophistication and balance.
+            </div>
+        </section>
+
+        <!-- Logo Concepts -->
+        <section class="section">
+            <h2>Logo Concepts</h2>
+            <div class="logo-concepts">
+                <div class="logo-concept">
+                    <h3 style="margin-bottom: 20px; color: #718096;">Horizontal Layout</h3>
+                    <div class="logo-horizontal">
+                        <span class="breathe">breathe</span>
+                        <span class="create">create</span>
+                        <span class="design">design</span>
+                    </div>
+                    <p style="color: #718096; margin-top: 20px;">Clean, modern, with animated "create" for dynamic feel</p>
+                </div>
+
+                <div class="logo-concept">
+                    <h3 style="margin-bottom: 20px; color: #718096;">Stacked Layout</h3>
+                    <div class="logo-stacked">
+                        <div class="breathe">breathe</div>
+                        <div class="create">create</div>
+                        <div class="design">design</div>
+                    </div>
+                    <p style="color: #718096; margin-top: 20px;">Vertical composition for compact spaces</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Direction -->
+        <section class="section">
+            <h2>Brand Direction: Fresh Botanical Sophistication</h2>
+            <div class="brand-direction">
+                <div class="direction-card">
+                    <h3>Photography Style</h3>
+                    <p>Mix of black & white, full color, and selective color pops. Focus on natural light, organic textures, and authentic moments.</p>
+                </div>
+
+                <div class="direction-card">
+                    <h3>Orchid Integration</h3>
+                    <p>Strategic use of orchid florals - elegant but not overdone. Use as accent elements, not primary focus. Sophisticated and subtle.</p>
+                </div>
+
+                <div class="direction-card">
+                    <h3>Visual Mood</h3>
+                    <p>Fresh, clean, botanical with sophisticated edge. Natural meets modern. Breathing space meets creative energy.</p>
+                </div>
+
+                <div class="direction-card">
+                    <h3>Design Aesthetic</h3>
+                    <p>Minimalist with organic warmth. Generous white space, botanical elements, refined color palette. Professional yet approachable.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Typography -->
+        <section class="section">
+            <h2>Typography Examples</h2>
+            <div class="typography-examples">
+                <div class="type-sample">
+                    <div class="type-heading">Primary Font - Headlines</div>
+                    <div class="font-display" style="font-weight: 300;">Breathe Create Design</div>
+                    <p style="color: #718096;">Light, modern sans-serif for elegant headlines</p>
+                </div>
+
+                <div class="type-sample">
+                    <div class="type-heading">Body Copy</div>
+                    <div class="font-body">
+                        We believe in creating spaces that breathe—where design meets purpose,
+                        and every element serves both form and function. Our approach combines
+                        botanical freshness with sophisticated design thinking.
+                    </div>
+                    <p style="color: #718096; margin-top: 15px;">Clean, readable sans-serif for all body text</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Applications -->
+        <section class="section">
+            <h2>Brand Applications</h2>
+            <div class="applications-grid">
+                <div class="application-card">
+                    <h3>Business Cards</h3>
+                    <p>Minimalist, botanical accents</p>
+                </div>
+                <div class="application-card" style="background: linear-gradient(135deg, #ab47bc 0%, #8e24aa 100%);">
+                    <h3>Website</h3>
+                    <p>Clean, spacious, interactive</p>
+                </div>
+                <div class="application-card">
+                    <h3>Social Media</h3>
+                    <p>Consistent color palette</p>
+                </div>
+                <div class="application-card" style="background: linear-gradient(135deg, #ab47bc 0%, #8e24aa 100%);">
+                    <h3>Packaging</h3>
+                    <p>Elegant, eco-friendly</p>
+                </div>
+                <div class="application-card">
+                    <h3>Print Collateral</h3>
+                    <p>Brochures, flyers, posters</p>
+                </div>
+                <div class="application-card" style="background: linear-gradient(135deg, #ab47bc 0%, #8e24aa 100%);">
+                    <h3>Signage</h3>
+                    <p>Indoor/outdoor applications</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Breathe Create Design Brand Moodboard &copy; 2025</p>
+            <p style="margin-top: 10px;">Created with care for a fresh botanical rebrand</p>
+        </footer>
+    </div>
+</body>
+</html>

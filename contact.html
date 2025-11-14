@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Melanie | Transformational Coaching for Gen X Women</title>
+    <meta name="description" content="Connect with Melanie Meurehg for transformational coaching, speaking collaborations, or general inquiries. Book a complimentary Clarity Call today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Color Palette */
+            --dark-bg: #3D2645;
+            --light-bg: #FEFDFD;
+            --lilac: #C193BA;
+            --cta-pink: #BA267B;
+            --text-dark: #3D2645;
+            --text-light: #FEFDFD;
+            --gold: #D4AF37;
+            --border-light: rgba(255, 255, 255, 0.3);
+            --border-dark: rgba(195, 147, 186, 0.3);
+
+            /* Typography */
+            --font-display: 'Playfair Display', serif;
+            --font-body: 'Lato', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            line-height: 1.7;
+            font-size: 16px;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--font-display);
+            font-weight: 400;
+            line-height: 1.3;
+        }
+
+        h1 {
+            font-size: 0;
+            position: absolute;
+            left: -9999px;
+        }
+
+        h2 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+        }
+
+        /* ===== BUTTON STYLES ===== */
+        .btn {
+            display: inline-block;
+            padding: 16px 40px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 0;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--cta-pink) 0%, var(--lilac) 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(186, 38, 123, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(186, 38, 123, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-dark);
+            border: 2px solid var(--lilac);
+        }
+
+        .btn-secondary:hover {
+            background: var(--lilac);
+            color: white;
+        }
+
+        .btn-tertiary {
+            background: transparent;
+            color: var(--lilac);
+            border: none;
+            text-decoration: underline;
+            padding: 8px 16px;
+        }
+
+        .btn-tertiary:hover {
+            color: var(--cta-pink);
+        }
+
+        /* ===== SECTION STRUCTURE ===== */
+        .section {
+            padding: 100px 20px;
+            position: relative;
+        }
+
+        .section-dark {
+            background: var(--dark-bg);
+            color: var(--text-light);
+        }
+
+        .section-light {
+            background: var(--light-bg);
+            color: var(--text-dark);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .container-narrow {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .bordered-container {
+            border: 1px solid;
+            padding: 60px;
+            border-radius: 10px;
+        }
+
+        .section-dark .bordered-container {
+            border-color: var(--border-light);
+        }
+
+        .section-light .bordered-container {
+            border-color: var(--border-dark);
+            background: rgba(253, 251, 251, 0.5);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* ===== HERO SECTION ===== */
+        #hero {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #hero::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(193, 147, 186, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-content h2 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: var(--lilac);
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .hero-description {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* ===== CLARITY CTA SECTION ===== */
+        #clarity-cta {
+            position: relative;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+
+        .small-text {
+            font-size: 0.95rem;
+            color: #666;
+            font-style: italic;
+            margin-top: 1rem;
+        }
+
+        /* ===== WHO THIS IS FOR SECTION ===== */
+        #who-this-is-for ul {
+            list-style: none;
+            margin: 2rem 0;
+        }
+
+        #who-this-is-for li {
+            padding: 12px 0 12px 30px;
+            position: relative;
+            font-size: 1.125rem;
+        }
+
+        #who-this-is-for li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--lilac);
+            font-size: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .subsection {
+            margin-top: 2.5rem;
+        }
+
+        /* ===== FORM SECTION ===== */
+        #form-section {
+            padding: 100px 20px;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .info-column h3 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-card {
+            margin-bottom: 2.5rem;
+            padding-left: 50px;
+            position: relative;
+        }
+
+        .info-card-icon {
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 2rem;
+        }
+
+        .info-card h4 {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-dark);
+        }
+
+        .info-card p {
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        /* Form Styling */
+        .form-container {
+            border: 1px solid var(--border-dark);
+            padding: 40px;
+            border-radius: 10px;
+            background: rgba(253, 251, 251, 0.5);
+        }
+
+        .form-container h3 {
+            font-size: 1.75rem;
+            margin-bottom: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--lilac);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .form-note {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 0.5rem;
+            line-height: 1.6;
+        }
+
+        .form-note a {
+            color: var(--lilac);
+            text-decoration: none;
+        }
+
+        .form-note a:hover {
+            text-decoration: underline;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .checkbox-group input[type="checkbox"] {
+            width: auto;
+            margin-top: 4px;
+            cursor: pointer;
+        }
+
+        .checkbox-group label {
+            margin-bottom: 0;
+            font-weight: 400;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+
+        .btn-submit {
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        /* ===== RESPONSE TIME SECTION ===== */
+        #response-time {
+            padding: 60px 20px;
+        }
+
+        #response-time h2 {
+            font-size: 2rem;
+        }
+
+        #response-time p {
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        .service-note {
+            font-size: 0.95rem;
+            color: #666;
+            line-height: 1.8;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid #eee;
+        }
+
+        /* ===== TESTIMONIAL SECTION ===== */
+        #testimonial {
+            padding: 80px 20px;
+        }
+
+        .testimonial-quote {
+            font-size: 1.5rem;
+            font-style: italic;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            color: var(--text-light);
+        }
+
+        .testimonial-quote::before {
+            content: '"';
+            font-size: 3rem;
+            color: var(--lilac);
+            line-height: 0;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-author {
+            font-size: 1rem;
+            color: var(--lilac);
+            font-weight: 700;
+        }
+
+        /* ===== FINAL CTA SECTION ===== */
+        #final-cta {
+            padding: 120px 20px;
+        }
+
+        #final-cta h2 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        #final-cta p {
+            font-size: 1.25rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .secondary-links {
+            margin-top: 2rem;
+            font-size: 0.95rem;
+        }
+
+        .secondary-links a {
+            color: var(--lilac);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .secondary-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 768px) {
+            .section {
+                padding: 60px 20px;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            h3 {
+                font-size: 1.5rem;
+            }
+
+            .hero-content h2 {
+                font-size: 2.25rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.25rem;
+            }
+
+            .bordered-container {
+                padding: 30px;
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .form-container {
+                padding: 30px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            #hero {
+                min-height: 50vh;
+            }
+
+            #final-cta {
+                padding: 80px 20px;
+            }
+
+            #final-cta h2 {
+                font-size: 2rem;
+            }
+
+            .info-card {
+                padding-left: 0;
+                margin-bottom: 2rem;
+            }
+
+            .info-card-icon {
+                position: relative;
+                display: block;
+                margin-bottom: 0.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h2 {
+                font-size: 1.75rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .testimonial-quote {
+                font-size: 1.25rem;
+            }
+        }
+
+        /* ===== SUCCESS MESSAGE ===== */
+        .success-message {
+            display: none;
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        /* ===== FORM VALIDATION ===== */
+        .form-group input.error,
+        .form-group select.error,
+        .form-group textarea.error {
+            border-color: #dc3545;
+        }
+
+        .error-message {
+            color: #dc3545;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+            display: none;
+        }
+
+        .error-message.show {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- SECTION 1: HERO -->
+    <section id="hero" class="section section-dark">
+        <div class="container container-narrow text-center">
+            <div class="bordered-container hero-content">
+                <h1>Contact Melanie | Transformational Coaching for Gen X Women</h1>
+                <h2>Contact Melanie</h2>
+                <p class="hero-subtitle">Transformational Coaching For Gen X Women</p>
+                <p class="hero-description">
+                    Whether you're curious about transformational coaching and mentoring, interested in a speaking collaboration, or have questions about working together, I'd be happy to hear from you.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: CLARITY CALL CTA -->
+    <section id="clarity-cta" class="section section-light">
+        <div class="container container-narrow text-center">
+            <div class="bordered-container">
+                <h2>Ready to Explore Coaching? – Take the Next Step</h2>
+                <p>
+                    Most women find a 45-minute Clarity Call more valuable than exchanging multiple emails—you'll get personalized insights immediately.
+                </p>
+                <p>
+                    If you're interested in learning more about how transformational coaching might support your transitional stage, your dreams and goals, I encourage you to book a complimentary Clarity Call.
+                </p>
+                <p>
+                    This conversation will help us both understand if we're well-aligned to work together.
+                </p>
+
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-secondary">Learn More About Clarity Calls</a>
+                    <a href="#" class="btn btn-primary">Book Your Call Directly</a>
+                </div>
+
+                <p class="small-text">
+                    No pressure, no strings attached—just you, me, and the realm of possibility.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: WHO THIS IS FOR -->
+    <section id="who-this-is-for" class="section section-dark">
+        <div class="container container-narrow">
+            <div class="bordered-container">
+                <h2 class="text-center">How Can I Support You?</h2>
+                <p class="text-center" style="font-size: 1.125rem; margin-bottom: 2rem;">
+                    This work is designed for women navigating transformation:
+                </p>
+
+                <ul>
+                    <li>Life purpose clarity after years of external success</li>
+                    <li>Balancing ambition with authentic feminine power</li>
+                    <li>Creating meaningful work that aligns with your values</li>
+                    <li>Business re-invention and feminine alignment</li>
+                </ul>
+
+                <div class="subsection">
+                    <p style="font-size: 1.125rem; margin-bottom: 1rem;">
+                        If you are visionary, creative and brave, and:
+                    </p>
+                    <ul>
+                        <li>Ready for change but unclear on next steps</li>
+                        <li>Successful externally but unfulfilled internally</li>
+                        <li>Called to greater authenticity and purpose</li>
+                        <li>Craving wholeness, softness and ease</li>
+                    </ul>
+                    <p style="font-size: 1.25rem; margin-top: 2rem; text-align: center; font-weight: 300;">
+                        Reach out.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: FORM SECTION -->
+    <section id="form-section" class="section section-light">
+        <div class="container">
+            <div class="two-column">
+                <!-- Left Column: Info -->
+                <div class="info-column">
+                    <h3>Ways to Connect</h3>
+
+                    <div class="info-card">
+                        <div class="info-card-icon">📞</div>
+                        <h4>Interested in Coaching?</h4>
+                        <p>
+                            If you're exploring transformational coaching or wondering if we might be a good fit to work together, I invite you to learn more about my complimentary Clarity Calls. This is the best way to explore how I might support your specific goals, dreams and situation.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon">🎤</div>
+                        <h4>Speaking & Collaborations</h4>
+                        <p>
+                            I'm honored to speak at events, appear on podcasts, and collaborate with aligned professionals. Please share details about your opportunity using the form.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon">📰</div>
+                        <h4>Media Inquiries</h4>
+                        <p>
+                            For press and media requests, please include your publication details and story angle in your message.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon">💬</div>
+                        <h4>General Questions</h4>
+                        <p>
+                            For any other inquiries, feel free to reach out using the contact form.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column: Form -->
+                <div class="form-column">
+                    <div class="form-container">
+                        <h3>Send Me a Message</h3>
+
+                        <div class="success-message" id="successMessage">
+                            Thank you for reaching out! Your message was received and will be replied to within 48 business hours.
+                        </div>
+
+                        <form id="contactForm" method="POST" action="#" onsubmit="return handleSubmit(event)">
+                            <div class="form-group">
+                                <label for="fullName">Your Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required>
+                                <span class="error-message" id="nameError">Please enter your full name</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message" id="emailError">Please enter a valid email address</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="regarding">What's this regarding? *</label>
+                                <select id="regarding" name="regarding" required>
+                                    <option value="">Please select...</option>
+                                    <option value="coaching">Question about coaching services</option>
+                                    <option value="speaking">Speaking engagement or podcast invitation</option>
+                                    <option value="media">Media inquiry</option>
+                                    <option value="partnership">Partnership or collaboration opportunity</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <span class="error-message" id="regardingError">Please select an option</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Your Message *</label>
+                                <textarea id="message" name="message" required placeholder="Please include relevant details about your inquiry"></textarea>
+                                <span class="error-message" id="messageError">Please enter your message</span>
+                                <p class="form-note">
+                                    <strong>Prefer speaking over typing?</strong><br>
+                                    If it feels easier, you're welcome to leave me a short 90-second-or-shorter voice message instead of writing. Just write "voice message" in the message box above so I know to look for it.<br>
+                                    <a href="#" class="btn-tertiary" style="display: inline; padding: 0;">Record Your Voice Message Securely</a>
+                                </p>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="consent" name="consent" required>
+                                    <label for="consent">
+                                        I agree to the <a href="#">Privacy Policy</a> and consent to being contacted.
+                                    </label>
+                                </div>
+                                <span class="error-message" id="consentError">You must agree to continue</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: RESPONSE TIME / REASSURANCE -->
+    <section id="response-time" class="section section-light">
+        <div class="container container-narrow text-center">
+            <h2>Your Privacy & Response Time</h2>
+            <p>
+                <strong>Response Time:</strong> I personally respond to all messages within 48 business hours.
+            </p>
+            <p>
+                Your information is confidential and will never be shared. Read my <a href="#" class="btn-tertiary" style="display: inline; padding: 0;">Privacy Policy</a> for details.
+            </p>
+
+            <div class="service-note">
+                Virtual coaching sessions available worldwide via Zoom<br>
+                Serving women globally from North America to Europe, Latin America to Australia and beyond<br>
+                Specializing in holistic transformation that honors both personal fulfillment and professional success.
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: TESTIMONIAL -->
+    <section id="testimonial" class="section section-dark">
+        <div class="container container-narrow text-center">
+            <div class="bordered-container">
+                <div class="testimonial-quote">
+                    What deeply impressed me was how clearly you received what I asked for—even though we hadn't spoken directly. With just a few words, I knew deep in my heart that you understood me.
+                </div>
+                <p class="testimonial-author">— Client Name</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: FINAL CTA -->
+    <section id="final-cta" class="section section-light">
+        <div class="container container-narrow text-center">
+            <h2>Let's Begin</h2>
+            <p>
+                Whether you're just beginning to explore transformation or ready to dive deep, your next step starts here.
+            </p>
+
+            <a href="#" class="btn btn-primary">Book Your Clarity Call</a>
+
+            <div class="secondary-links">
+                Or if you prefer to explore first:<br>
+                <a href="#">View VIP Days</a> |
+                <a href="#">Learn About 1:1 Coaching</a> |
+                <a href="#">Read My Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript for Form Validation & Handling -->
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+
+            // Clear previous errors
+            document.querySelectorAll('.error').forEach(el => el.classList.remove('error'));
+            document.querySelectorAll('.error-message').forEach(el => el.classList.remove('show'));
+
+            // Get form values
+            const fullName = document.getElementById('fullName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const regarding = document.getElementById('regarding').value;
+            const message = document.getElementById('message').value.trim();
+            const consent = document.getElementById('consent').checked;
+
+            let hasError = false;
+
+            // Validate full name
+            if (fullName === '') {
+                document.getElementById('fullName').classList.add('error');
+                document.getElementById('nameError').classList.add('show');
+                hasError = true;
+            }
+
+            // Validate email
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (email === '' || !emailRegex.test(email)) {
+                document.getElementById('email').classList.add('error');
+                document.getElementById('emailError').classList.add('show');
+                hasError = true;
+            }
+
+            // Validate regarding
+            if (regarding === '') {
+                document.getElementById('regarding').classList.add('error');
+                document.getElementById('regardingError').classList.add('show');
+                hasError = true;
+            }
+
+            // Validate message
+            if (message === '') {
+                document.getElementById('message').classList.add('error');
+                document.getElementById('messageError').classList.add('show');
+                hasError = true;
+            }
+
+            // Validate consent
+            if (!consent) {
+                document.getElementById('consent').classList.add('error');
+                document.getElementById('consentError').classList.add('show');
+                hasError = true;
+            }
+
+            if (hasError) {
+                return false;
+            }
+
+            // In a real implementation, this would submit to a server
+            // For now, we'll just show the success message
+            document.getElementById('contactForm').style.display = 'none';
+            document.getElementById('successMessage').classList.add('show');
+
+            // Scroll to success message
+            document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            return false;
+        }
+
+        // Clear error on input
+        document.querySelectorAll('input, select, textarea').forEach(field => {
+            field.addEventListener('input', function() {
+                this.classList.remove('error');
+                const errorId = this.id + 'Error';
+                const errorEl = document.getElementById(errorId);
+                if (errorEl) {
+                    errorEl.classList.remove('show');
+                }
+            });
+        });
+
+        document.getElementById('consent').addEventListener('change', function() {
+            this.classList.remove('error');
+            document.getElementById('consentError').classList.remove('show');
+        });
+    </script>
+</body>
+</html>
